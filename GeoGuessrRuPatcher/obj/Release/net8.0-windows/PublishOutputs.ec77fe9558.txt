@@ -1,0 +1,5 @@
+C:\Users\fluttY\Downloads\Geoguessr_ru_fixed_1.0.2\GeoGuessrRuPatcher\GeoGuessrRuPatcher\bin\Release\net8.0-windows\publish\GeoGuessrRuPatcher.exe
+C:\Users\fluttY\Downloads\Geoguessr_ru_fixed_1.0.2\GeoGuessrRuPatcher\GeoGuessrRuPatcher\bin\Release\net8.0-windows\publish\GeoGuessrRuPatcher.dll
+C:\Users\fluttY\Downloads\Geoguessr_ru_fixed_1.0.2\GeoGuessrRuPatcher\GeoGuessrRuPatcher\bin\Release\net8.0-windows\publish\GeoGuessrRuPatcher.deps.json
+C:\Users\fluttY\Downloads\Geoguessr_ru_fixed_1.0.2\GeoGuessrRuPatcher\GeoGuessrRuPatcher\bin\Release\net8.0-windows\publish\GeoGuessrRuPatcher.runtimeconfig.json
+C:\Users\fluttY\Downloads\Geoguessr_ru_fixed_1.0.2\GeoGuessrRuPatcher\GeoGuessrRuPatcher\bin\Release\net8.0-windows\publish\GeoGuessrRuPatcher.pdb

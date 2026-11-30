@@ -1,0 +1,16 @@
+C:\Users\fluttY\Downloads\Geoguessr_ru_fixed_1.0.2\GeoGuessrRuPatcher\GeoGuessrRuPatcher\bin\Debug\net8.0-windows\GeoGuessrRuPatcher.exe
+C:\Users\fluttY\Downloads\Geoguessr_ru_fixed_1.0.2\GeoGuessrRuPatcher\GeoGuessrRuPatcher\bin\Debug\net8.0-windows\GeoGuessrRuPatcher.deps.json
+C:\Users\fluttY\Downloads\Geoguessr_ru_fixed_1.0.2\GeoGuessrRuPatcher\GeoGuessrRuPatcher\bin\Debug\net8.0-windows\GeoGuessrRuPatcher.runtimeconfig.json
+C:\Users\fluttY\Downloads\Geoguessr_ru_fixed_1.0.2\GeoGuessrRuPatcher\GeoGuessrRuPatcher\bin\Debug\net8.0-windows\GeoGuessrRuPatcher.runtimeconfig.dev.json
+C:\Users\fluttY\Downloads\Geoguessr_ru_fixed_1.0.2\GeoGuessrRuPatcher\GeoGuessrRuPatcher\bin\Debug\net8.0-windows\GeoGuessrRuPatcher.dll
+C:\Users\fluttY\Downloads\Geoguessr_ru_fixed_1.0.2\GeoGuessrRuPatcher\GeoGuessrRuPatcher\bin\Debug\net8.0-windows\GeoGuessrRuPatcher.pdb
+C:\Users\fluttY\Downloads\Geoguessr_ru_fixed_1.0.2\GeoGuessrRuPatcher\GeoGuessrRuPatcher\obj\Debug\net8.0-windows\GeoGuessrRuPatcher.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fluttY\Downloads\Geoguessr_ru_fixed_1.0.2\GeoGuessrRuPatcher\GeoGuessrRuPatcher\obj\Debug\net8.0-windows\GeoGuessrRuPatcher.AssemblyInfoInputs.cache
+C:\Users\fluttY\Downloads\Geoguessr_ru_fixed_1.0.2\GeoGuessrRuPatcher\GeoGuessrRuPatcher\obj\Debug\net8.0-windows\GeoGuessrRuPatcher.AssemblyInfo.cs
+C:\Users\fluttY\Downloads\Geoguessr_ru_fixed_1.0.2\GeoGuessrRuPatcher\GeoGuessrRuPatcher\obj\Debug\net8.0-windows\GeoGuessrRuPatcher.csproj.CoreCompileInputs.cache
+C:\Users\fluttY\Downloads\Geoguessr_ru_fixed_1.0.2\GeoGuessrRuPatcher\GeoGuessrRuPatcher\obj\Debug\net8.0-windows\GeoGuessrRuPatcher.dll
+C:\Users\fluttY\Downloads\Geoguessr_ru_fixed_1.0.2\GeoGuessrRuPatcher\GeoGuessrRuPatcher\obj\Debug\net8.0-windows\refint\GeoGuessrRuPatcher.dll
+C:\Users\fluttY\Downloads\Geoguessr_ru_fixed_1.0.2\GeoGuessrRuPatcher\GeoGuessrRuPatcher\obj\Debug\net8.0-windows\GeoGuessrRuPatcher.pdb
+C:\Users\fluttY\Downloads\Geoguessr_ru_fixed_1.0.2\GeoGuessrRuPatcher\GeoGuessrRuPatcher\obj\Debug\net8.0-windows\GeoGuessrRuPatcher.genruntimeconfig.cache
+C:\Users\fluttY\Downloads\Geoguessr_ru_fixed_1.0.2\GeoGuessrRuPatcher\GeoGuessrRuPatcher\obj\Debug\net8.0-windows\ref\GeoGuessrRuPatcher.dll
+C:\Users\fluttY\Downloads\Geoguessr_ru_fixed_1.0.2\GeoGuessrRuPatcher\GeoGuessrRuPatcher\obj\Debug\net8.0-windows\GeoGuess.583E5E64.Up2Date

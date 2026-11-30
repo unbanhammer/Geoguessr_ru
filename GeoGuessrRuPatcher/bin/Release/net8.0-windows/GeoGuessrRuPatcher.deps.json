@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "GeoGuessrRuPatcher/1.0.2": {
+        "runtime": {
+          "GeoGuessrRuPatcher.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "GeoGuessrRuPatcher/1.0.2": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
