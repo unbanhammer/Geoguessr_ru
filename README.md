@@ -26,21 +26,6 @@
 </p>
 
 ---
-
-## Скриншоты
-
-<p align="center">
-  <img src="assets/patcher-window.png" alt="Окно GeoGuessr Duels RU Patcher" width="720" />
-  <br />
-  <em>Окно патчера: установка, восстановление, проверка и журнал операций.</em>
-</p>
-
-<p align="center">
-  <img src="assets/geoguessr-russian.png" alt="Интерфейс GeoGuessr Duels с русификацией" width="960" />
-  <br />
-  <em>Пример русифицированного интерфейса игры.</em>
-</p>
-
 ## Возможности
 
 - Автоматический поиск GeoGuessr Duels в библиотеках Steam.
