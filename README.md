@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/app-icon.png" alt="GeoGuessr Duels RU Patcher icon" width="132" />
+  <img src="GeoGuessrRuPatcher/app.ico" alt="GeoGuessr Duels RU Patcher icon" width="132" />
 </p>
 
 <h1 align="center">GeoGuessr Duels RU Patcher</h1>
